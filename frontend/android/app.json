@@ -1,0 +1,14 @@
+﻿{
+  "expo": {
+    "name": "CULIVIO",
+    "slug": "culivo",
+    "scheme": "culivo",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "plugins": ["expo-router"],
+    "experiments": { "typedRoutes": true },
+    "android": { "package": "com.culivo.app" }
+  }
+}
+
